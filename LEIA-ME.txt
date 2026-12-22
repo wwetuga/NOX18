@@ -1,0 +1,28 @@
+NOX18 3.0 - demonstração de portal 18+
+
+ABRIR:
+1. Extrai o ZIP.
+2. Abre NOX18/index.html no Chrome.
+
+INCLUI:
+- Página inicial responsiva.
+- Vídeos demonstrativos com filtros: gratuitos, premium e guias.
+- Espaços para incorporar vídeos oficiais de parceiros e conteúdos licenciados de criadores.
+- Montra com ligações a lojas externas.
+- Perfis de criadores/parceiros (demonstração).
+- Modelo visual de plano Premium de 4,99 €/mês.
+
+AINDA NÃO FAZ:
+- Não aloja nem reproduz vídeos adultos reais.
+- Não tem upload de criadores, contas, pagamentos, subscrições, anúncios ou tracking.
+- Os links das lojas são normais, não afiliados.
+- A janela 18+ é apenas demonstrativa, não é verificação de idade legal.
+- O email parcerias@nox18.example é fictício.
+
+ANTES DE LANÇAR:
+- Escolher fornecedores de conteúdo e obter licenças/consentimentos e prova de idade de todas as pessoas retratadas.
+- Implementar verificação de idade adequada e controlos de acesso.
+- Criar contas, moderação, denúncias e processo de remoção.
+- Rever RGPD, cookies, termos, privacidade, direitos de autor e legislação portuguesa/europeia.
+- Confirmar que alojamento, processador de pagamentos e rede de anúncios aceitam expressamente conteúdo adulto.
+- Só depois ativar pagamentos, publicidade e links de afiliado.
